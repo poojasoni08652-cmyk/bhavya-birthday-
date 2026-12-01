@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Bhavya ♡</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;background:#5b0718;
+ background-image:radial-gradient(ellipse at center,#8c1830,#39000d 85%);
+ display:flex;align-items:center;justify-content:center;
+ font-family:Georgia,serif;color:#382619;padding:20px;
+}
+.scene{width:min(390px,94vw);perspective:1500px}
+.book{
+ position:relative;width:100%;height:590px;
+ background:#100e0d;border:9px solid #171312;
+ border-radius:5px 14px 14px 5px;
+ box-shadow:0 20px 60px #160006, inset 7px 0 8px #000;
+ padding:12px;
+}
+.book:before{
+ content:"";position:absolute;left:8px;top:0;bottom:0;
+ width:5px;background:#34201b;
+}
+.page{
+ position:absolute;inset:15px 14px 15px 23px;
+ padding:30px 23px;
+ background:
+ radial-gradient(ellipse at 15% 20%,#9d754b33,transparent 30%),
+ radial-gradient(ellipse at 85% 80%,#80573533,transparent 35%),
+ repeating-linear-gradient(0deg,#00000005 0 1px,transparent 1px 4px),
+ #e6d2a9;
+ clip-path:polygon(2% 1%,98% 0,99% 3%,97% 7%,100% 12%,98% 19%,100% 26%,97% 34%,100% 43%,98% 52%,100% 61%,97% 70%,99% 80%,96% 90%,98% 99%,2% 98%,3% 92%,0 85%,3% 76%,1% 67%,3% 57%,0 48%,3% 38%,1% 28%,3% 18%,1% 9%);
+ box-shadow:inset 0 0 35px #805b3940;
+ overflow:auto;
+ transform-origin:left center;
+ transition:transform .85s ease,opacity .7s;
+}
+.page.hidden{display:none}
+.page.turn{transform:rotateY(-180deg);opacity:0}
+h1,h2{text-align:center;color:#633b28}
+h1{font-size:31px;font-style:italic}
+h2{font-size:24px}
+p{font-size:16px;line-height:1.8;text-align:center}
+.small{text-align:center;font-size:11px;letter-spacing:3px;color:#87644a}
+.heart{text-align:center;font-size:30px}
+.tape{
+ position:absolute;top:8px;left:38%;width:75px;height:20px;
+ background:#b69a6a99;transform:rotate(-5deg)
+}
+.photo{
+ width:165px;height:205px;background:#f8f1df;
+ padding:10px 10px 30px;margin:25px auto;
+ box-shadow:2px 5px 12px #47331e55;transform:rotate(-3deg);
+ display:flex;align-items:center;justify-content:center;
+ text-align:center;color:#8b7357;font-size:13px;
+}
+.photo span{border:1px dashed #b39b78;padding:35px 10px}
+button{
+ background:#2b1715;color:#f0d9ac;border:1px solid #9a7950;
+ padding:12px 23px;font-family:Georgia,serif;
+ letter-spacing:1px;cursor:pointer;border-radius:3px;
+}
+.controls{display:flex;justify-content:center;gap:12px;margin-top:18px}
+#count{text-align:center;color:#f1d8b4;font-size:12px;margin-top:12px;letter-spacing:2px}
+</style>
+</head>
+<body>
+<div class="scene">
+ <div class="book">
+
+  <section class="page" id="p0">
+   <div class="tape"></div>
+   <p class="small">A LITTLE SOMETHING FOR YOU</p>
+   <div style="height:65px"></div>
+   <div class="heart">♡</div>
+   <h1>Dear Bhavya...</h1>
+   <p>Ek chhoti si duniya,<br>sirf tere naam. 🥹</p>
+   <div style="height:40px"></div>
+   <p class="small">OPEN WITH LOVE</p>
+  </section>
+
+  <section class="page hidden" id="p1">
+   <p class="small">CHAPTER ONE · THE GIRL</p>
+   <h2>It's all about YOU ♡</h2>
+   <div class="photo"><span>YOUR PRETTIEST PHOTO GOES HERE 📸</span></div>
+   <p>Kuchh log life mein aate hain,<br>aur poori story hi pretty bana dete hain. 💗</p>
+   <div class="heart">✿</div>
+  </section>
+
+  <section class="page hidden" id="p2">
+   <p class="small">CHAPTER TWO · MEMORIES</p>
+   <h2>Little moments ♡</h2>
+   <div class="photo"><span>OUR FAVOURITE MEMORY 📸</span></div>
+   <p>Chhoti-chhoti baatein, random hasi,<br>aur woh memories jo hamesha special rahengi. 🎀</p>
+   <div class="heart">♡ ♡ ♡</div>
+  </section>
+
+  <section class="page hidden" id="p3">
+   <p class="small">CHAPTER THREE · FROM MY HEART</p>
+   <h2>For my person 💌</h2>
+   <p>HAPPIEST BIRTHDAY MERI BHAVYAAAA!! 😭💗 Tu mere liye kitni special hai, shayad main kabhi words mein explain hi nahi kar paaungi. Kuchh log bas dost nahi hote, woh dheere-dheere dil ka sabse pyaara hissa ban jaate hain. Aur tu mere liye wahi hai!! 🥹🫶🏻</p>
+   <p>Thank you meri life mein hone ke liye, meri memories ka hissa banne ke liye aur bas TU hone ke liye. Bhagwan kare teri life hamesha khushiyon, pyaar aur beautiful surprises se bhari rahe. 🧿🌷</p>
+   <div class="heart">I LOVE YOU ♡</div>
+  </section>
+
+  <section class="page hidden" id="p4">
+   <p class="small">THE LAST PAGE · BUT NOT THE END</p>
+   <div style="height:65px"></div>
+   <div class="heart">🦋</div>
+   <h1>Forever special</h1>
+   <p>Kuchh log memories nahi bante...</p>
+   <p>Woh khud ek khoobsurat memory ban jaate hain. 🤍</p>
+   <div style="height:35px"></div>
+   <h2>Happy Birthday, Bhavya! 🎂</h2>
+   <p class="small">MADE WITH ALL MY LOVE ♡</p>
+  </section>
+
+ </div>
+ <div class="controls">
+  <button onclick="prev()">← BACK</button>
+  <button onclick="next()">NEXT PAGE →</button>
+ </div>
+ <div id="count">PAGE 01 / 05</div>
+</div>
+<script>
+let current=0;
+const total=5;
+function show(n){
+ document.querySelectorAll('.page').forEach((p,i)=>{
+  p.classList.toggle('hidden',i!==n);
+  p.classList.remove('turn');
+ });
+ document.getElementById('count').textContent=
+ 'PAGE 0'+(n+1)+' / 05';
+}
+function next(){
+ if(current<total-1){current++;show(current);}
+}
+function prev(){
+ if(current>0){current--;show(current);}
+}
+show(0);
+</script>
+</body>
+</html>
